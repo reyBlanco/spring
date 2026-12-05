@@ -17,7 +17,7 @@ label{
 }
 
 .formulario{
-width: 90%;
+    width: 90%;
     max-width: 350px;
     margin: 30px auto;
     padding: 20px;
@@ -31,4 +31,15 @@ width: 90%;
     background-color: aqua;
     font-size: 30px;
     color: rgb(254, 2, 2);
+}
+
+#bloqueRespuesta{
+    color: gold;
+    font-size: 30px;
+
+    width: 90%;
+    max-width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
 }

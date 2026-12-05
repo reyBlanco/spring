@@ -4,15 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/styles.css">
-    <script src="" defer></script>
+    <script src="./script/fetch.js" defer></script>
     <title>Document</title>
 </head>
 <body>
     <h1>HOLA MUNDO</h1>
     <div class="formulario">
-        <label >Nombre:</label><input type="text"><br>
-        <label >pasatiempo:</label><input type="text"><br>
+        <label >IP:</label><input type="text" id="ip"><label >PORT:</label><input type="text" id="port"><br>
+        <label >Nombre:</label><input type="text" id="nombre"><br>
+        <label >pasatiempo:</label><input type="text" id="pasatiempo"><br>
         <input type="submit" value="enviar" id="botonEnviar">
     </div>
+
+    <div id="bloqueRespuesta"></div>
 </body>
 </html>
