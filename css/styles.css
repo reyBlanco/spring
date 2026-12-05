@@ -10,3 +10,17 @@ h1{
     font-size: 30px;
     color: aqua;
 }
+
+label{
+    color: aqua;
+    font-size: 40px;
+}
+
+#botonEnviar{
+    position: relative;
+    left: 30px;
+    top:10px;
+    background-color: aqua;
+    font-size: 30px;
+    color: rgb(217, 4, 4);
+}
