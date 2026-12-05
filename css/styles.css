@@ -16,6 +16,14 @@ label{
     font-size: 40px;
 }
 
+.formulario{
+width: 90%;
+    max-width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
 #botonEnviar{
     position: relative;
     left: 30px;
