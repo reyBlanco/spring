@@ -33,7 +33,7 @@ D.addEventListener("click",(event)=>{
         console.log(JSON.stringify(obj))
         
         let paquete={
-            url:`http://${$ip.value}:${$port.value}/a`,
+            url:`https://${$ip.value}/a`,
             body:obj,
             method:"POST",
             headers:{
